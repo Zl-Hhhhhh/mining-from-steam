@@ -17,3 +17,4 @@ tmp/
 /output/topic_selection/task12-20261114/**/*.joblib
 /output/topic_selection/task12-20261114/**/fit_assignments.json
 /output/topic_selection/task12-20261114/unsupervised_*/config.json
+Group_4_Project/Data/frozen-data.zip
