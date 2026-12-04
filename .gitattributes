@@ -55,6 +55,7 @@
 /config/rq3_exploratory.json -text
 /config/rq3_structured_exploratory.json -text
 /scripts/structured_rq_weights.py -text
+/scripts/assign_topics_v1_cluster_derived.py -text
 /tests/test_rq3_analysis.py -text
 /docs/rq3-exploratory.md -text
 /output/rq3/** -text
