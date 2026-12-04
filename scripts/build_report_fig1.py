@@ -258,7 +258,7 @@ def generate_fig1(out_path: Path = DEFAULT_OUTPUT, dpi: int = 300) -> Path:
     ax.text(
         (x1 + x4 + w4) / 2,
         0.37,
-        "Validation Safeguards:   Unsupervised topics (zero label leakage)   |   Cluster-robust SEs & Holm correction   |   11-16 sensitivity checks per RQ",
+        "Validation Safeguards:   Unsupervised topics (zero label leakage)   |   Cluster-robust SEs & Holm correction   |   8-16 sensitivity checks per RQ",
         fontsize=8.6,
         fontweight="bold",
         color=NAVY,
